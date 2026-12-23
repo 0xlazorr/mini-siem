@@ -1,0 +1,7 @@
+rules:
+  - id: ssh_bruteforce
+    event_type: ssh_fail
+    group_by: src_ip
+    threshold: 5
+    window_seconds: 60
+    cooldown_seconds: 300
